@@ -10,7 +10,7 @@
     "component": "./DankQuickSearch.qml",
     "settings": "./DankQuickSearchSettings.qml",
     "trigger": "!",
-    "requires_dms": ">=1.4.0",
+    "requires_dms": ">=2.0.0",
     "requires": ["xdg-open"],
     "permissions": [
         "settings_read",
