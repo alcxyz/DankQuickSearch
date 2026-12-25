@@ -6,6 +6,8 @@ as its GitHub release notes.
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-25
+
 ### Changed
 
 - **Requires DMS 2.0 or newer.** The plugin now uses the widgets that replaced the deprecated ones ([#18](https://github.com/alcxyz/DankQuickSearch/pull/18) by bbedward) and its settings page does not open on DMS 1.x. If you are still on 1.x, stay on [0.3.1](https://github.com/alcxyz/DankQuickSearch/releases/tag/v0.3.1) and do not update the plugin: the DMS 1.x plugin manager always installs the newest version.
