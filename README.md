@@ -1,6 +1,10 @@
 # DankQuickSearch
 
-A minimal launcher plugin for [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) that adds quick web search and AI chat prompts with engine prefixes.
+A minimal launcher plugin for [Dux Shell (DMS, formerly DankMaterialShell)](https://github.com/duxlabs-dev/dux-shell) that adds quick web search and AI chat prompts with engine prefixes.
+
+Requires DMS 2.0 or newer. On DMS 1.x use
+[0.3.1](https://github.com/alcxyz/DankQuickSearch/releases/tag/v0.3.1), the last version that
+supports it.
 
 ![Screenshot](docs/screenshot.png)
 
@@ -34,7 +38,7 @@ programs.dank-material-shell.plugins.dankQuickSearch = {
 
 ### Manual
 
-Copy the plugin directory to `~/.config/DankMaterialShell/plugins/DankQuickSearch/`.
+Copy the plugin directory to `~/.config/dms/plugins/DankQuickSearch/`.
 For an identifiable development build, stage `dist/dev` first and copy
 `dist/dev/share/dms-plugins/DankQuickSearch/` instead of the raw checkout.
 

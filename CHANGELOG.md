@@ -6,6 +6,10 @@ as its GitHub release notes.
 
 ## [Unreleased]
 
+### Changed
+
+- **Requires DMS 2.0 or newer.** The plugin now uses the widgets that replaced the deprecated ones ([#18](https://github.com/alcxyz/DankQuickSearch/pull/18) by bbedward) and its settings page does not open on DMS 1.x. If you are still on 1.x, stay on [0.3.1](https://github.com/alcxyz/DankQuickSearch/releases/tag/v0.3.1) and do not update the plugin: the DMS 1.x plugin manager always installs the newest version.
+
 ## [0.3.1] - 2026-09-20
 
 - Development installs (built from `dist/dev` via `scripts/package.py` or the Nix `default.nix`) now stamp themselves with an identifiable version like `X.Y.Z-dev.<commit>` (with a `.dirty` suffix for uncommitted changes), so a dev build can be told apart from a real release without touching the tracked plugin version. Release packaging still requires a clean checkout at the exact `vX.Y.Z` tag.
